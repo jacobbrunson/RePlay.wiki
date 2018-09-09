@@ -5,7 +5,7 @@ This page lists a host of errors we may encounter while working with Visual Stud
 ## Release Builds 
 
 No matching ABIs: [solution](https://forums.xamarin.com/discussion/88273/no-matching-abis-only-in-release-only-on-windows)  
-Possible solution to a release build problem: [solution](https://stackoverflow.com/questions/49279506/release-build-of-xamarin-android-app-fails-debug-build-succeeds)  
+Possible solution to a generic release build problem: [solution](https://stackoverflow.com/questions/49279506/release-build-of-xamarin-android-app-fails-debug-build-succeeds)  
  
 ## Android Versioning 
  
