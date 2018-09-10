@@ -18,4 +18,4 @@ MonoGame latest version possibly not being downloaded: [solution](https://www.re
 
 ## Activities
 
-Transitioning between activiites gives Java.Lang.NullPointerException: [solution](https://stackoverflow.com/questions/31320905/run-android-activity-from-c-sharp-codei-use-xamarin-with-monogame)  
+Transitioning between activities gives Java.Lang.NullPointerException: [solution](https://stackoverflow.com/questions/31320905/run-android-activity-from-c-sharp-codei-use-xamarin-with-monogame)  
