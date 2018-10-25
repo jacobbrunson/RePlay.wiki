@@ -3,6 +3,7 @@
 This page lists a host of errors we may encounter while working with Visual Studio and provides possible solutions for resolving them. This page can be updated as we find more errors and possible solutions to those problems.  
 
 ## General Builds (Release or Debug)
+
 The name "Resource" does not exist in the current context: [solution](https://stackoverflow.com/questions/23819974/the-name-resource-does-not-exist-in-the-current-context)
 
 ## Release Builds 
