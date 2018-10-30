@@ -24,4 +24,4 @@ To view a nicely formatted graph output of your commit history, enter the follow
 
 > git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --
 
-and press `Enter`. You can also save this as a function wherever your preferred shell (be it Bash, Fish, Zsh, etc.) loads its scripts/functions and give it an easy to remember name like `gitpprint` or `gpprint`.
+and press `Enter`. You can also save this as a function wherever your preferred shell (be it Bash, Fish, Zsh, etc.) loads its scripts/functions and give it an easy to remember name like `gitpprint` or `gpprint`. The above code is the credit of [http://garmoncheg.blogspot.com/2012/06/pretty-git-log.html](http://garmoncheg.blogspot.com/2012/06/pretty-git-log.html).
