@@ -15,3 +15,13 @@ On Linux/Mac, go to your home directory by entering `cd` on the command line. Th
 #### Windows
 
 On Windows, navigate to "C:\Users\YourUserName\AppData\Local\Microsoft\VisualStudioEmulator\Android\Containers\Local\Devices" and edit the [cfg](https://guido1993.wordpress.com/2015/05/05/how-to-overcome-the-2-gb-ram-limit-on-android-visual-studio-2015-emulators/) file corresponding to your virtual device to increase the allocated RAM.
+
+## Git
+
+## Pretty Commit History
+
+To view a nicely formatted graph output of your commit history, enter the following on your command line
+
+> git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --
+
+and press `Enter`. You can also save this as a function wherever your preferred shell (be it Bash, Fish, Zsh, etc.) loads its scripts/functions and give it an easy to remember name like `gitpprint` or `gpprint`.
